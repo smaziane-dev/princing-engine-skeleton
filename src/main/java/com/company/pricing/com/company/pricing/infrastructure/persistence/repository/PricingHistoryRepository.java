@@ -1,9 +1,7 @@
+package com.company.pricing.infrastructure.persistence.repository;
 
-    package com.company.pricing.infrastructure.persistence.repository;
+import com.company.pricing.infrastructure.persistence.entity.PricingHistoryEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
-public interface PricingHistoryRepository {
-        // TODO: no implementation — skeleton only
-    }
+public interface PricingHistoryRepository extends JpaRepository<PricingHistoryEntity, Long> {
+}

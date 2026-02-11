@@ -1,9 +1,21 @@
+package com.company.pricing.interfaces.api.dto;
 
-    package com.company.pricing.interfaces.api.dto;
+import java.time.LocalDateTime;
 
-    /**
- * Squelette - aucune implémentation.
- */
 public class TraceStepDto {
-        // TODO: no implementation — skeleton only
+    private LocalDateTime timestamp;
+    private String message;
+
+    public TraceStepDto() {
     }
+
+    public TraceStepDto(LocalDateTime timestamp, String message) {
+        this.timestamp = timestamp;
+        this.message = message;
+    }
+
+    public LocalDateTime getTimestamp() { return timestamp; }
+    public void setTimestamp(LocalDateTime timestamp) { this.timestamp = timestamp; }
+    public String getMessage() { return message; }
+    public void setMessage(String message) { this.message = message; }
+}

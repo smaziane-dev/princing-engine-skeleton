@@ -1,9 +1,14 @@
+package com.company.pricing.domain.policy;
 
-    package com.company.pricing.domain.policy;
+import com.company.pricing.domain.model.Promotion;
 
-    /**
- * Squelette - aucune implémentation.
- */
+import java.util.Comparator;
+import java.util.List;
+
 public class ApplicationOrderPolicy {
-        // TODO: no implementation — skeleton only
+    public List<Promotion> order(List<Promotion> promotions) {
+        return promotions.stream()
+                .sorted(Comparator.comparingInt(Promotion::priority).reversed())
+                .toList();
     }
+}

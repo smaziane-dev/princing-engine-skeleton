@@ -1,9 +1,14 @@
+package com.company.pricing.domain.model;
 
-    package com.company.pricing.domain.model;
-
-    /**
- * Squelette - aucune implémentation.
- */
 public class RejectedPromotion {
-        // TODO: no implementation — skeleton only
+    private final String code;
+    private final String reason;
+
+    public RejectedPromotion(String code, String reason) {
+        this.code = code;
+        this.reason = reason;
     }
+
+    public String code() { return code; }
+    public String reason() { return reason; }
+}

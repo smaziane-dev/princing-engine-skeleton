@@ -1,9 +1,10 @@
+package com.company.pricing.application.usecase;
 
-    package com.company.pricing.application.usecase;
+import com.company.pricing.application.model.ApplyPromotionsCommand;
+import com.company.pricing.domain.model.AppliedPromotion;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
+import java.util.List;
+
 public interface ApplyPromotionsUseCase {
-        // TODO: no implementation — skeleton only
-    }
+    List<AppliedPromotion> apply(ApplyPromotionsCommand command);
+}

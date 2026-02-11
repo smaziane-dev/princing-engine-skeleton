@@ -1,9 +1,13 @@
+package com.company.pricing.infrastructure.config;
 
-    package com.company.pricing.infrastructure.config;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
 
-    /**
- * Squelette - aucune implémentation.
- */
+@Configuration
 public class JsonConfig {
-        // TODO: no implementation — skeleton only
+    @Bean
+    public ObjectMapper objectMapper() {
+        return new ObjectMapper().findAndRegisterModules();
     }
+}

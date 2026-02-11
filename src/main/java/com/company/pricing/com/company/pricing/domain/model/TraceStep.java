@@ -1,9 +1,16 @@
+package com.company.pricing.domain.model;
 
-    package com.company.pricing.domain.model;
+import java.time.LocalDateTime;
 
-    /**
- * Squelette - aucune implémentation.
- */
 public class TraceStep {
-        // TODO: no implementation — skeleton only
+    private final LocalDateTime timestamp;
+    private final String message;
+
+    public TraceStep(LocalDateTime timestamp, String message) {
+        this.timestamp = timestamp;
+        this.message = message;
     }
+
+    public LocalDateTime timestamp() { return timestamp; }
+    public String message() { return message; }
+}
