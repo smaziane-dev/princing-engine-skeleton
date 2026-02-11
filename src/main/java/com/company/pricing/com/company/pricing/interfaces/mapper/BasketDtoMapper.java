@@ -1,9 +1,15 @@
+package com.company.pricing.interfaces.mapper;
 
-    package com.company.pricing.interfaces.mapper;
+import com.company.pricing.domain.model.Basket;
+import com.company.pricing.domain.model.BasketLine;
+import com.company.pricing.domain.model.Money;
+import com.company.pricing.domain.model.Product;
+import com.company.pricing.interfaces.api.dto.BasketRequestDto;
 
-    /**
- * Squelette - aucune implémentation.
- */
 public class BasketDtoMapper {
-        // TODO: no implementation — skeleton only
+    public Basket toDomain(BasketRequestDto dto) {
+        return new Basket(dto.getCustomerType(), dto.getLines().stream()
+                .map(line -> new BasketLine(new Product(line.getSku(), line.getSku(), new Money(line.getUnitPrice())), line.getQuantity()))
+                .toList());
     }
+}

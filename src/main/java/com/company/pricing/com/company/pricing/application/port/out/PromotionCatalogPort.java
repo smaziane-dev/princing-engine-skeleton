@@ -1,9 +1,9 @@
+package com.company.pricing.application.port.out;
 
-    package com.company.pricing.application.port.out;
+import com.company.pricing.domain.model.Promotion;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
+import java.util.List;
+
 public interface PromotionCatalogPort {
-        // TODO: no implementation — skeleton only
-    }
+    List<Promotion> findAllActive();
+}

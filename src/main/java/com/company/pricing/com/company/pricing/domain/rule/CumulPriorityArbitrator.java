@@ -1,9 +1,17 @@
+package com.company.pricing.domain.rule;
 
-    package com.company.pricing.domain.rule;
+import com.company.pricing.domain.model.Promotion;
+import com.company.pricing.domain.model.PromotionCumulRule;
 
-    /**
- * Squelette - aucune implémentation.
- */
+import java.util.Comparator;
+import java.util.List;
+
 public class CumulPriorityArbitrator {
-        // TODO: no implementation — skeleton only
+    public List<Promotion> arbitrate(List<Promotion> eligiblePromotions) {
+        return eligiblePromotions.stream()
+                .filter(p -> p.cumulRule() == PromotionCumulRule.EXCLUSIVE)
+                .max(Comparator.comparingInt(Promotion::priority))
+                .map(List::of)
+                .orElse(eligiblePromotions);
     }
+}

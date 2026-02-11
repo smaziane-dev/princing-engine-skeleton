@@ -1,9 +1,17 @@
+package com.company.pricing.domain.model;
 
-    package com.company.pricing.domain.model;
-
-    /**
- * Squelette - aucune implémentation.
- */
 public class AppliedPromotion {
-        // TODO: no implementation — skeleton only
+    private final String code;
+    private final String label;
+    private final Money discount;
+
+    public AppliedPromotion(String code, String label, Money discount) {
+        this.code = code;
+        this.label = label;
+        this.discount = discount;
     }
+
+    public String code() { return code; }
+    public String label() { return label; }
+    public Money discount() { return discount; }
+}

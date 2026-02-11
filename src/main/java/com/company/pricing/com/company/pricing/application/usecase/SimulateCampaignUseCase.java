@@ -1,9 +1,6 @@
+package com.company.pricing.application.usecase;
 
-    package com.company.pricing.application.usecase;
+import com.company.pricing.application.port.in.SimulateCampaignPort;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
-public interface SimulateCampaignUseCase {
-        // TODO: no implementation — skeleton only
-    }
+public interface SimulateCampaignUseCase extends SimulateCampaignPort {
+}

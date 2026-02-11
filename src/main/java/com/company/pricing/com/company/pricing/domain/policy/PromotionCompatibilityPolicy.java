@@ -1,9 +1,11 @@
+package com.company.pricing.domain.policy;
 
-    package com.company.pricing.domain.policy;
+import com.company.pricing.domain.model.Promotion;
+import com.company.pricing.domain.model.PromotionCumulRule;
 
-    /**
- * Squelette - aucune implémentation.
- */
 public class PromotionCompatibilityPolicy {
-        // TODO: no implementation — skeleton only
+    public boolean isCompatible(Promotion alreadySelected, Promotion candidate) {
+        return alreadySelected.cumulRule() == PromotionCumulRule.CUMULABLE
+                && candidate.cumulRule() == PromotionCumulRule.CUMULABLE;
     }
+}

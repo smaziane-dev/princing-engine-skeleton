@@ -1,9 +1,6 @@
+package com.company.pricing.application.usecase;
 
-    package com.company.pricing.application.usecase;
+import com.company.pricing.application.port.in.CalculatePricePort;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
-public interface CalculatePriceUseCase {
-        // TODO: no implementation — skeleton only
-    }
+public interface CalculatePriceUseCase extends CalculatePricePort {
+}

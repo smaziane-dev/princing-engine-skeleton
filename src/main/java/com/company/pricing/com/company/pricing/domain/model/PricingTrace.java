@@ -1,9 +1,17 @@
+package com.company.pricing.domain.model;
 
-    package com.company.pricing.domain.model;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
-    /**
- * Squelette - aucune implémentation.
- */
 public class PricingTrace {
-        // TODO: no implementation — skeleton only
+    private final List<TraceStep> steps = new ArrayList<>();
+
+    public void add(TraceStep step) {
+        steps.add(step);
     }
+
+    public List<TraceStep> steps() {
+        return Collections.unmodifiableList(steps);
+    }
+}

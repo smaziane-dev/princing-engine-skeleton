@@ -1,9 +1,9 @@
+package com.company.pricing.application.usecase;
 
-    package com.company.pricing.application.usecase;
+import com.company.pricing.application.model.PricingResultView;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
+import java.util.List;
+
 public interface GetPricingHistoryUseCase {
-        // TODO: no implementation — skeleton only
-    }
+    List<PricingResultView> getHistory();
+}

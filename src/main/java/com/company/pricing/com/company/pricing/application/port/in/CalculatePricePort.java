@@ -1,9 +1,8 @@
+package com.company.pricing.application.port.in;
 
-    package com.company.pricing.application.port.in;
+import com.company.pricing.application.model.CalculatePriceCommand;
+import com.company.pricing.application.model.PricingResultView;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
 public interface CalculatePricePort {
-        // TODO: no implementation — skeleton only
-    }
+    PricingResultView calculate(CalculatePriceCommand command);
+}

@@ -1,9 +1,15 @@
+package com.company.pricing.application.model;
 
-    package com.company.pricing.application.model;
+import com.company.pricing.domain.model.Basket;
 
-    /**
- * Squelette - aucune implémentation.
- */
 public class CalculatePriceCommand {
-        // TODO: no implementation — skeleton only
+    private final Basket basket;
+
+    public CalculatePriceCommand(Basket basket) {
+        this.basket = basket;
     }
+
+    public Basket basket() {
+        return basket;
+    }
+}

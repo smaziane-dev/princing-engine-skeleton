@@ -1,9 +1,10 @@
+package com.company.pricing.application.port.out;
 
-    package com.company.pricing.application.port.out;
+import com.company.pricing.application.model.PricingResultView;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
+import java.util.List;
+
 public interface PricingHistoryPort {
-        // TODO: no implementation — skeleton only
-    }
+    void save(PricingResultView resultView);
+    List<PricingResultView> findAll();
+}

@@ -1,9 +1,21 @@
+package com.company.pricing.domain.model;
 
-    package com.company.pricing.domain.model;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
-    /**
- * Squelette - aucune implémentation.
- */
 public class Basket {
-        // TODO: no implementation — skeleton only
+    private final String customerType;
+    private final List<BasketLine> lines;
+
+    public Basket(String customerType, List<BasketLine> lines) {
+        this.customerType = customerType == null ? "STANDARD" : customerType;
+        this.lines = new ArrayList<>(lines == null ? List.of() : lines);
     }
+
+    public String customerType() { return customerType; }
+
+    public List<BasketLine> lines() {
+        return Collections.unmodifiableList(lines);
+    }
+}

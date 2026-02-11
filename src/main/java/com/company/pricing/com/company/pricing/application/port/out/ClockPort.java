@@ -1,9 +1,7 @@
+package com.company.pricing.application.port.out;
 
-    package com.company.pricing.application.port.out;
+import java.time.LocalDateTime;
 
-    /**
- * Contrat - aucune implémentation dans le squelette.
- */
 public interface ClockPort {
-        // TODO: no implementation — skeleton only
-    }
+    LocalDateTime now();
+}
